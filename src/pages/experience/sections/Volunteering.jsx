@@ -5,6 +5,29 @@ export default function Volunteering() {
     <div className="overflow-x-auto">
       <h1 className="text-3xl font-bold mb-2 text-grayscale-200">Volunteering Experience</h1>
 
+      <hr></hr>
+
+      <div>
+        <h3 className="text-lg font-bold">UNICEF USA</h3>
+        <p className="text-sm italic">2026 — 2026</p>
+        <ul className="list-disc list-inside">
+          <li className="mt-1">Produced a landscape analysis on next-generation philanthropic engagement strategies, synthesizing findings across 10+ organizational models to inform UNICEF USA's youth outreach approach</li>
+          <li className="mt-1">Identified key behavioral and demographic patterns in Gen Z donor engagement, contributing data-backed recommendations to organizational strategy discussions</li>
+        </ul>
+      </div>
+
+      <hr className="mb-4"></hr>
+
+      <div>
+        <h3 className="text-lg font-bold">Asian Americans and Pacific Islanders for Civic Empowerment Education Fund (AAPI FORCE-EF)</h3>
+        <p className="text-sm italic">2024 — 2026</p>
+        <ul className="list-disc list-inside">
+          <li className="mt-1">Analyzed Kern county turf data and organized a doorknocking assignment map for over 16,000 households in the week leading up to the 2026 Midterms.</li>
+          <li className="mt-1">Participated in phone banks to encourage voter engagement and answer questions surrounding the 2024 election, California's Prop 50 Special Election, and 2026 Midterm Elections.</li>
+          <li className="mt-1">Canvassed with AAPI FORCE-EF to directly engage voters in discussions about local issues ahead of vital elections that the organization was advocating for.</li>
+        </ul>
+      </div>
+
       <hr className="mb-4"></hr>
 
       <div className="space-y-4">
@@ -17,17 +40,6 @@ export default function Volunteering() {
             <li className="mt-1">Answered questions and communicated with students about assignments to help convey insights and details about basic Python coding.</li>
             <li className="mt-1">Created projects to post onto the program's forums and engaged in discussions to help get the entire cohort of over 20,000 students engaged in the world of coding.</li>
             <li className="mt-1">Provided encouragement and support to students from diverse backgrounds who were learning to code for the first time.</li>
-          </ul>
-        </div>
-
-        <hr></hr>
-
-        <div>
-          <h3 className="text-lg font-bold">Asian Americans and Pacific Islanders for Civic Empowerment Education Fund (AAPI FORCE-EF)</h3>
-          <p className="text-sm italic">2024-2025</p>
-          <ul className="list-disc list-inside">
-            <li className="mt-1">Participated in phone banks to encourage voter engagement and answer questions surrounding the 2024 election and California's Prop 50 Special Election.</li>
-            <li className="mt-1">Canvassed with AAPI FORCE-EF to directly engage voters in discussions about local issues ahead of vital elections that the organization was advocating for.</li>
           </ul>
         </div>
 
@@ -48,7 +60,7 @@ export default function Volunteering() {
         <div>
           <h3 className="text-lg font-bold">Stanford Human-Centered Artificial Intelligence (HAI)</h3>
           <p className="font-medium">Research Assistant</p>
-          <p className="text-sm italic">2025-2025</p>
+          <p className="text-sm italic">2025 — 2025</p>
           <ul className="list-disc list-inside">
             <li className="mt-1">Conducted interviews with current tech industry workers about the culture of AI in their respective workplaces</li>
             <li className="mt-1">Regularly offered insights through debriefs in regular meetings that contributed to the tone of the research. It helped establish how these reactions looked from a third-party perspective on this new influential force in the workplace is impacting the style of work for these employees in the future.</li>

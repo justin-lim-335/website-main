@@ -74,6 +74,21 @@
       "links": {
         "Dashboard Link": "https://docs.google.com/spreadsheets/d/1gz0cOdlsLi78OeG8ko4fEDUqA91WF2XqybiBBUeD4us/edit?usp=sharing"
       }
+    },
+    {
+      "id": 6,
+      "title": "Philanthropy Landscape Analysis",
+      "short": "Report for UNICEF USA's Young Professionals Network",
+      "description": "Youth Engagement Program report created as a part of UNICEF USA's inaugural Young Professionals Network program.",
+      "content": "As a part of UNICEF USA's Young Professionals Network Program, I conducted research on other organizations to formulate a landscape analysis of other programs in the nonprofit space that work to reach youth donors. This was inspired by an article that stated that donorship from smaller dollar donors was on the decline and so the only way to build that back up in a sustainable manner is to engage with donors as early as possible. Researching into peer-to-peer fundraisers, youth programs, and community organizations allowed our group to share insights as to how to improve programs like these in the future. ",
+      "skills": ["Powerpoint", "Canva", "Reporting", "Issue Assessment"],
+      "category": "Nonprofit Projects",
+      "date": "2026-06",
+      "image": "../assets/project6.png",
+      "links": {
+        "Landscape Analysis Report": "https://docs.google.com/spreadsheets/d/1gz0cOdlsLi78OeG8ko4fEDUqA91WF2XqybiBBUeD4us/edit?usp=sharing", 
+        "Presentation": "https://drive.google.com/file/d/1W61IMhn_s9uX-az1r-Qx78-vk7WO27dk/view?usp=sharing"
+      }
     }
   ]
 }

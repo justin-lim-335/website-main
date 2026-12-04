@@ -19,8 +19,7 @@ export default function Home() {
           <p className="mb-4 leading-relaxed">
             I’m a data analyst passionate about intersecting analytical rigor and
             technical expertise with social causes I care about. In my free time,
-            I enjoy dancing, learning new languages, playing games (video, board, and trading card), and
-            solving NYT word puzzles.
+            I enjoy dancing, learning new languages, and playing games (video, board, and trading card).
           </p>
           <p className="mb-6 font-bold">
             For more information about my academic, professional, leadership, and volunteering
@@ -45,15 +44,15 @@ export default function Home() {
             <legend className="box-title">Currently...</legend>
             <div className="grid-container">
               <div className="grid-item font-bold">Reading:</div>
-              <div className="grid-item">The Butcher's Masquerade, Mockingjay</div>
+              <div className="grid-item">Monstrilio, Reincarnation Blues</div>
               <div className="grid-item font-bold">Listening:</div>
-              <div className="grid-item">Baekhyun, Malcolm Todd, The Marias</div>
+              <div className="grid-item">Yerin Baek, HEIZE, UAU</div>
               <div className="grid-item font-bold">Watching:</div>
-              <div className="grid-item">Attack on Titan, The Middle</div>
+              <div className="grid-item">Abbott Elementary, Blue Lock</div>
               <div className="grid-item font-bold">Playing:</div>
-              <div className="grid-item">Hollow Knight, One Piece TCG</div>
+              <div className="grid-item">Munchkin, Betrayal at House on the Hill</div>
               <div className="grid-item font-bold">Learning:</div>
-              <div className="grid-item">Mandarin, Calligraphy, AWS</div>
+              <div className="grid-item">Mandarin, Guitar</div>
             </div>
           </fieldset>
         </div>
@@ -70,7 +69,7 @@ export default function Home() {
             <strong>Stanford University</strong>, Management Science & Engineering B.S.
           </p>
           <p>
-            <strong>Previous Role:</strong> External Manager, Stanford Student Enterprises
+            <strong>Previous Role:</strong> Dielectric Etch Process Technician, Lam Research
           </p>
           <fieldset className="rounded-box-with-title w-full sm:w-auto text-left sm:text-center">
             <p className="font-bold">

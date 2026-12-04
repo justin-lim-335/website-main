@@ -8,6 +8,32 @@ export default function Professional() {
       <hr className="mb-4"></hr>
 
       <div className="space-y-4">
+
+        <div>
+          <h3 className="text-lg font-bold">Code In Place</h3>
+          <p className="font-medium">Marketing Intern</p>
+          <p className="text-sm italic">2026 — 2026</p>
+          <ul className="list-disc list-inside">
+            <li className="mt-1">Collaborated with engineers to execute 100+ end-to-end etch plans across 20+ customer projects, supporting precision lab processes within a semiconductor manufacturing environment.</li>
+            <li className="mt-1">Developed process documentation for lab responsibilities to ensure accuracy, consistency, and knowledge transfer across the team.</li>
+          </ul>
+        </div>
+
+        <hr></hr>
+
+
+        <div>
+          <h3 className="text-lg font-bold">Lam Research</h3>
+          <p className="font-medium">Dielectric Etch Process Technician</p>
+          <p className="text-sm italic">2025 — 2026</p>
+          <ul className="list-disc list-inside">
+            <li className="mt-1">Developed and executed an outreach strategy across 800+ contacts to drive recruitment for the Code In Place program, expanding the applicant pipeline for a global CS education initiative.</li>
+            <li className="mt-1">Partnered with nonprofits to build intentional community pipelines, increasing program accessibility for underrepresented populations.</li>
+          </ul>
+        </div>
+
+        <hr></hr>
+
         <div>
           <h3 className="text-lg font-bold">Stanford Asian American Activities Center (A3C)</h3>
           <p className="font-medium">AIM Coordinator</p>
